@@ -1,0 +1,2 @@
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/_deps/ds-build/src/imports/utils/QuickStudioUtils_autogen/include/../EWIEGA46WW/moc_quickstudiocsvtablemodel_p.cpp.json
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/_deps/ds-build/src/imports/utils/QuickStudioUtils_autogen/include/../EWIEGA46WW/moc_quickstudiofilereader_p.cpp.json

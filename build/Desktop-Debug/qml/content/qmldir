@@ -1,0 +1,13 @@
+module content
+linktarget contentplugin
+optional plugin contentplugin
+classname contentPlugin
+typeinfo content.qmltypes
+prefer :/qt/qml/content/
+App 1.0 App.qml
+Screen01 1.0 Screen01.ui.qml
+ControlPanel 1.0 ControlPanel.qml
+Tabbar 1.0 Tabbar.qml
+TargetSettings 1.0 TargetSettings.qml
+BackgroundSettings 1.0 BackgroundSettings.qml
+

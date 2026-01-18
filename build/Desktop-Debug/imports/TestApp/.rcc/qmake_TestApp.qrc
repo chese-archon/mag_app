@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/TestApp">
+    <file alias="qmldir">/home/anna/projects/maga/TestApp/build/Desktop-Debug/qml/TestApp/qmldir</file>
+  </qresource>
+</RCC>
+

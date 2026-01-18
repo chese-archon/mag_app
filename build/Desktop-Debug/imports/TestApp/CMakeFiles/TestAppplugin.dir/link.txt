@@ -1,0 +1,2 @@
+/usr/bin/llvm-ar-18 qc ../../qml/TestApp/libTestAppplugin.a CMakeFiles/TestAppplugin.dir/TestAppplugin_autogen/mocs_compilation.cpp.o CMakeFiles/TestAppplugin.dir/TestAppplugin_TestAppPlugin.cpp.o
+/usr/bin/llvm-ranlib-18 ../../qml/TestApp/libTestAppplugin.a

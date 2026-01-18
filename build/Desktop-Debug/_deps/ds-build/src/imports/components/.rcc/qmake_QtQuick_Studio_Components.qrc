@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt-project.org/imports/QtQuick/Studio/Components">
+    <file alias="qmldir">/home/anna/projects/maga/TestApp/build/Desktop-Debug/qml/QtQuick/Studio/Components/qmldir</file>
+  </qresource>
+</RCC>
+

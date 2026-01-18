@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/qt/qml/TestApp/">
+    <file alias="Constants.qml">/home/anna/projects/maga/TestApp/imports/TestApp/Constants.qml</file>
+    <file alias="DirectoryFontLoader.qml">/home/anna/projects/maga/TestApp/imports/TestApp/DirectoryFontLoader.qml</file>
+    <file alias="EventListModel.qml">/home/anna/projects/maga/TestApp/imports/TestApp/EventListModel.qml</file>
+    <file alias="EventListSimulator.qml">/home/anna/projects/maga/TestApp/imports/TestApp/EventListSimulator.qml</file>
+  </qresource>
+</RCC>
+

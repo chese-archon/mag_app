@@ -1,0 +1,2 @@
+/usr/bin/llvm-ar-18 qc libTestApp.a CMakeFiles/TestApp.dir/TestApp_autogen/mocs_compilation.cpp.o CMakeFiles/TestApp.dir/testapp_qmltyperegistrations.cpp.o CMakeFiles/TestApp.dir/.rcc/qmlcache/TestApp_Constants_qml.cpp.o CMakeFiles/TestApp.dir/.rcc/qmlcache/TestApp_DirectoryFontLoader_qml.cpp.o CMakeFiles/TestApp.dir/.rcc/qmlcache/TestApp_EventListModel_qml.cpp.o CMakeFiles/TestApp.dir/.rcc/qmlcache/TestApp_EventListSimulator_qml.cpp.o
+/usr/bin/llvm-ranlib-18 libTestApp.a

@@ -1,0 +1,15 @@
+-rootPath
+/home/anna/projects/maga/TestApp
+-cmake-output
+-output-file
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/.qt_plugins/Qt6_QmlPlugins_Imports_TestAppApp.cmake
+-importPath
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/qml/Main
+-importPath
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/qml
+-importPath
+/usr/lib/x86_64-linux-gnu/qt6/qml
+-qrcFiles
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/.rcc/configuration.qrc
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/.rcc/qmake_Main.qrc
+/home/anna/projects/maga/TestApp/build/Desktop-Debug/.rcc/TestAppApp_raw_qml_0.qrc

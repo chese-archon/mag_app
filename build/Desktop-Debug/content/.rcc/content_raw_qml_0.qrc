@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="/qt/qml/content/">
+    <file alias="App.qml">/home/anna/projects/maga/TestApp/content/App.qml</file>
+    <file alias="Screen01.ui.qml">/home/anna/projects/maga/TestApp/content/Screen01.ui.qml</file>
+    <file alias="ControlPanel.qml">/home/anna/projects/maga/TestApp/content/ControlPanel.qml</file>
+    <file alias="Tabbar.qml">/home/anna/projects/maga/TestApp/content/Tabbar.qml</file>
+    <file alias="TargetSettings.qml">/home/anna/projects/maga/TestApp/content/TargetSettings.qml</file>
+    <file alias="BackgroundSettings.qml">/home/anna/projects/maga/TestApp/content/BackgroundSettings.qml</file>
+    <file alias="fonts/fonts.txt">/home/anna/projects/maga/TestApp/content/fonts/fonts.txt</file>
+    <file alias="images/drone_photo_clear.png">/home/anna/projects/maga/TestApp/content/images/drone_photo_clear.png</file>
+    <file alias="images/drone_place.jpeg">/home/anna/projects/maga/TestApp/content/images/drone_place.jpeg</file>
+    <file alias="images/drone_photo_clear.png">/home/anna/projects/maga/TestApp/content/images/drone_photo_clear.png</file>
+  </qresource>
+</RCC>
+
